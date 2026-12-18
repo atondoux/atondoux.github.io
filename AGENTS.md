@@ -238,7 +238,7 @@ Read by the delivery hooks. Edit with care: unknown fields are rejected.
 ```json
 {
   "tracker": "github",
-  "vaultRoot": "My Second Brain/10. Projects/atondoux.github.io",
+  "vaultRoot": "~/.claude/vaults/atondoux.github.io",
   "testCommands": ["pnpm test:unit", "pnpm test:e2e"],
   "testGlobs": ["**/*.test.*", "**/*.spec.*", "**/__tests__/**"],
   "exemptGlobs": ["**/*.md"],
